@@ -1,1 +1,5 @@
-# da3
+FROM nginx:alpine
+
+COPY . /usr/share/nginx/html
+
+EXPOSE 80
